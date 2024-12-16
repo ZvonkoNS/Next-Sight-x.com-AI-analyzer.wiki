@@ -1,6 +1,3 @@
-Here's the content converted into markdown:
-
-```
 # Setup Instructions for Next-Sight-x.com-AI-analyzer
 
 ## **1. Clone the Repository**
