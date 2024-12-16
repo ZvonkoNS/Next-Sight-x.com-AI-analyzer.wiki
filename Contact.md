@@ -7,3 +7,6 @@ We specialize in OSINT, HUMINT, and comprehensive background checks. Contact us 
 
 Training Opportunities:
 Want to learn how to conduct professional investigations using the latest tools and techniques? Ask about our customized training programs for individuals, organizations, and law enforcement.
+* https://next-sight.com/services/trainings/osint-training
+* https://next-sight.com/services/investigations-worldwide
+https://next-sight.com/contact-us
