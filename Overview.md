@@ -1,4 +1,3 @@
-Overview
 The Next Sight - X.com AI Analyzer is a tool for monitoring and analyzing online behavior on X.com (formerly Twitter). It uses Natural Language Processing (NLP) and keyword analysis to detect potential harmful behaviors like:
 
 Toxicity
